@@ -40,15 +40,31 @@ public class Inventory {
                     System.out.println("Producto agregado correctamente.");
                     break;
                 case "2":
-                    System.out.println("\n--- Inventario ---");
-                    for (Map.Entry<String, Integer> entry : products.entrySet()) {
-                        System.out.println(entry.getKey() + ": " + entry.getValue());
-                    }
+                    printInventory();
                     break;
                 case "3":
                     return;
                 default:
                     System.out.println("Opción inválida. Intente nuevamente.");
+            }
+        }
+    }
+
+    public int getStock(String productName) {
+        return products.getOrDefault(productName, 0);
+    }
+
+    public void updateStock(String productName, int quantity) {
+        products.put(productName, quantity);
+    }
+
+    public void printInventory() {
+        System.out.println("\n--- Inventario Actual ---");
+        if (products.isEmpty()) {
+            System.out.println("El inventario está vacío.");
+        } else {
+            for (Map.Entry<String, Integer> entry : products.entrySet()) {
+                System.out.println(entry.getKey() + ": " + entry.getValue());
             }
         }
     }

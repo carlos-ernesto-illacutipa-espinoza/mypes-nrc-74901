@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" name="modules.InventoryTest" time="0.126" tests="5" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="24"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="D:\Universidad Continental\Pruebas y calidad de software\MYPEs\MYPEs\target\test-classes;D:\Universidad Continental\Pruebas y calidad de software\MYPEs\MYPEs\target\classes;C:\Users\CarlosErnesto\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\CarlosErnesto\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="java.vm.vendor" value="Azul Systems, Inc."/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="http://www.azul.com/"/>
+    <property name="user.timezone" value="America/Lima"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="24"/>
+    <property name="user.country" value="PE"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="D:\Program Files\Apache NetBeans\jdk\bin"/>
+    <property name="sun.java.command" value="C:\Users\CARLOS~1\AppData\Local\Temp\surefire4639121115541740679\surefirebooter10181454882113447090.jar C:\Users\CarlosErnesto\AppData\Local\Temp\surefire4639121115541740679 2025-12-07T16-43-46_629-jvmRun1 surefire4699570253417895994tmp surefire_04622835984046343434tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="test" value="modules.**.*Test"/>
+    <property name="surefire.test.class.path" value="D:\Universidad Continental\Pruebas y calidad de software\MYPEs\MYPEs\target\test-classes;D:\Universidad Continental\Pruebas y calidad de software\MYPEs\MYPEs\target\classes;C:\Users\CarlosErnesto\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\CarlosErnesto\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\CarlosErnesto"/>
+    <property name="user.language" value="es"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-07-15"/>
+    <property name="java.home" value="D:\Program Files\Apache NetBeans\jdk"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\Universidad Continental\Pruebas y calidad de software\MYPEs\MYPEs"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\CARLOS~1\AppData\Local\Temp\surefire4639121115541740679\surefirebooter10181454882113447090.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="24.0.2+12"/>
+    <property name="user.name" value="CarlosErnesto"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Zulu24.32+13-CA"/>
+    <property name="maven.ext.class.path" value="D:\Program Files\Apache NetBeans\java\maven-nblib\netbeans-eventspy.jar"/>
+    <property name="localRepository" value="C:\Users\CarlosErnesto\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="http://www.azul.com/support/"/>
+    <property name="java.io.tmpdir" value="C:\Users\CARLOS~1\AppData\Local\Temp\"/>
+    <property name="java.version" value="24.0.2"/>
+    <property name="user.dir" value="D:\Universidad Continental\Pruebas y calidad de software\MYPEs\MYPEs"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="D:\Program Files\Apache NetBeans\jdk\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;[INSTALLDIR];C:\Program Files (x86)\Intel\iCLS Client\;C:\Program Files\Intel\iCLS Client\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files\Common Files\Microsoft Shared\Microsoft Online Services;C:\Program Files (x86)\Common Files\Microsoft Shared\Microsoft Online Services;C:\Windows\System32\OpenSSH\;c:\Program Files (x86)\Intel\Intel(R) Management Engine Components\DAL;c:\Program Files\Intel\Intel(R) Management Engine Components\DAL;c:\Program Files (x86)\Intel\Intel(R) Management Engine Components\IPT;c:\Program Files\Intel\Intel(R) Management Engine Components\IPT;C:\Users\CarlosErnesto\AppData\Roaming\nvm;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\120\Tools\Binn\;C:\Program Files\dotnet\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\laragon\bin\php\php-7.4.33-Win32-vc15-x64;C:\ProgramData\ComposerSetup\bin;C:\Program Files (x86)\CodeSmith\v8.5\;C:\Program Files\IDM Computer Solutions\UltraCompare;C:\Program Files\PuTTY\;C:\Program Files\IDM Computer Solutions\UltraFinder;C:\Program Files\IDM Computer Solutions\UltraEdit;C:\Users\CarlosErnesto\AppData\Roaming\nvm;C:\nvm4w\nodejs;C:\Program Files\Git\cmd;C:\Program Files\PowerShell\7\;C:\Program Files\cursor\resources\app\bin;C:\laragon\bin;C:\laragon\bin\apache\httpd-2.4.54-win64-VS16\bin;C:\laragon\bin\composer;C:\laragon\bin\git\bin;C:\laragon\bin\git\cmd;C:\laragon\bin\git\mingw64\bin;C:\laragon\bin\git\usr\bin;C:\laragon\bin\laragon\utils;C:\laragon\bin\mysql\mysql-8.0.30-winx64\bin;C:\laragon\bin\nginx\nginx-1.22.0;C:\laragon\bin\ngrok;C:\laragon\bin\nodejs\node-v18;C:\laragon\bin\notepad++;C:\laragon\bin\php\php-7.4.33-Win32-vc15-x64;C:\laragon\bin\python\python-3.10;C:\laragon\bin\python\python-3.10\Scripts;C:\laragon\bin\redis\redis-x64-5.0.14.1;C:\laragon\bin\telnet;C:\laragon\usr\bin;C:\Users\CarlosErnesto\AppData\Local\Yarn\config\global\node_modules\.bin;C:\Users\CarlosErnesto\AppData\Roaming\Composer\vendor\bin;C:\Users\CarlosErnesto\AppData\Roaming\npm;C:\Users\CarlosErnesto\AppData\Local\Microsoft\WindowsApps;C:\Users\CarlosErnesto\AppData\Local\Programs\oh-my-posh\bin;C:\Users\CarlosErnesto\AppData\Roaming\nvm;C:\Users\CarlosErnesto\.dotnet\tools;C:\Program Files\Azure Data Studio\bin;C:\Users\CarlosErnesto\.deno\bin;C:\Users\CarlosErnesto\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\CarlosErnesto\AppData\Roaming\nvm;C:\nvm4w\nodejs;C:\Users\CarlosErnesto\.dotnet\tools;C:\Users\CarlosErnesto\AppData\Local\Programs\Windsurf\bin;C:\Program Files\JetBrains\WebStorm 2025.2.1\bin;C:\Users\CarlosErnesto\AppData\Local\Programs\Antigravity\bin;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Azul Systems, Inc."/>
+    <property name="java.vm.version" value="24.0.2+12"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="68.0"/>
+  </properties>
+  <testcase name="testPrintInventory" classname="modules.InventoryTest" time="0.022"/>
+  <testcase name="testPrintEmptyInventory" classname="modules.InventoryTest" time="0"/>
+  <testcase name="testAddProductAndGetStock" classname="modules.InventoryTest" time="0"/>
+  <testcase name="testGetStockForNonExistentProduct" classname="modules.InventoryTest" time="0.001"/>
+  <testcase name="testUpdateExistingProduct" classname="modules.InventoryTest" time="0"/>
+</testsuite>
